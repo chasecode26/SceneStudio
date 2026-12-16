@@ -1,0 +1,9 @@
+settings.json
+data/
+.venv/
+__pycache__/
+*.py[cod]
+models/
+services/
+settings.json.tmp
+/integrations/

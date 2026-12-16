@@ -1,0 +1,14 @@
+{
+  "ffmpeg": "",
+  "ffprobe": "",
+  "output_width": 1080,
+  "voice": "zh-CN-YunxiNeural",
+  "source_captions": true,
+  "llm_base_url": "",
+  "llm_api_key": "",
+  "llm_model": "",
+  "doubao_server": "",
+  "doubao_python": "",
+  "doubao_image_model": "",
+  "doubao_video_model": ""
+}
